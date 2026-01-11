@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Warna Brand Ekotifa */
+  --color-ekotifa-dark: #062C22;   /* Emerald Gelap */
+  --color-ekotifa-earth: #4A3728;  /* Cokelat Bumi */
+  --color-ekotifa-cream: #FDFCF8;  /* Background Utama */
+  --color-ekotifa-accent: #C5A16F; /* Highlight Gold/Sand */
+
+  /* Font Serif untuk Kesan Elegan */
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+:root {
+  --background: #FDFCF8;
+  --foreground: #062C22;
+}
+
+body {
+  background-color: var(--color-ekotifa-cream);
+  color: var(--color-ekotifa-dark);
+  font-family: var(--font-sans);
+}
